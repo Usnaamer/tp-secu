@@ -8,7 +8,7 @@
 | 4 | Format des adresses : premiere lettre du prenom, point, nom, @acme-be.example | equipe.html | Chercher sur le site | oui |
 | 5 | Factures fournisseurs : service comptabilite (Nadia Peeters) - factures@acme-be.example.| contact.html | Chercher sur le site | oui |
 | 6 | Paiements traites chaque vendredi. | contact.html | Chercher sur le site | oui |
-| 7 | s.maes Créatrice de l'image pour la réunion 2024 | equipe-2024.jpg   | Exiftool | non |
+| 7 | s.maes Créatrice de l'image pour la réunion 2024 | 2024-reunion.jpg   | Exiftool | non |
 | 8 | Centre-ville / campus de l'UCLouvain à Louvain-la-Neuve (code postal 1348) | siege.jpg  | Exiftool | non |
 
 
@@ -19,7 +19,15 @@
 ## Flags
 | # | Flag | Où | Comment |
 |---|---|---|---|
-| 1 | Adresse du siège : Centre-ville / campus de l'UCLouvain à Louvain-la-Neuve (code postal 1348) fait par Sophie Maes a 8h47 en 2025 | Dans l'image du siege.jpg | exiftool | 
+| 1 | Adresse du siège : Centre-ville / campus de l'UCLouvain à Louvain-la-Neuve (code postal 1348) fait par Sophie Maes a 8h47 en 2025 | Dans l'image du siege.jpg | exiftool |
+| 2 | Procédure VPN ACME créée et modifiée par m.vandenberghe le 14/03/2025 à 09h12 UTC | Dans les métadonnées de `procedure-vpn.docx` | `exiftool procedure-vpn.docx` |
+| 3 | On peut voir des donnée sensibles ainsi que l'architecture du network et d'autres données ssur la photo de la réunion  | 2024-reunion.jpg  | yeux |
+| 4 | Fichier fourni ou créé/modifié par Claude, sans date de création indiquée | Dans les métadonnées C2PA et les données après le PNG de `logo.png` | `exiftool logo.png` |
+| 5 | Réseau Wi-Fi ACME-Guest, mot de passe : `ACME{qr_code_scanne}`. Auteur et date inconnus | Dans le QR code de `qr.png` | `zbarimg qr.png` |
+| 6 | Flag : `ACME{pdf_metadata_auteur}`. Auteur : j.lefevre. Date de création non renseignée | Dans les métadonnées du PDF `rapport-2025.pdf`, champ Keywords | `exiftool rapport-2025.pdf` |
+
+
+
 
 
 ## Le profil de la cible
