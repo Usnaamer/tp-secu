@@ -1,4 +1,4 @@
-# TP1 — Fiche de renseignement ACME-BE (nom, prénom)
+# TP1 — Fiche de renseignement ACME-BE (Munguia Coca, Gaspard)
 ## Trouvailles
 | # | Information | Source (page / fichier) | Méthode (outil, commande) | Fuite volontaire ? |
 |---|---|---|---|---|
@@ -13,9 +13,6 @@
 | 9 | m.vandenberghe est le seul emploie qui ne vigure pas sur le site | procedure-vpn.docx  | Exiftool | non |
 
 
-
-
-
 ## Flags
 | # | Flag | Où | Comment |
 |---|---|---|---|
@@ -27,12 +24,16 @@
 | 6 | Flag : `ACME{pdf_metadata_auteur}`. Auteur : j.lefevre. Date de création non renseignée | Dans les métadonnées du PDF `rapport-2025.pdf`, champ Keywords | `exiftool rapport-2025.pdf` |
 | 7 | `ACME{binwalk_zip_planque}` | secret.txt | binwalk puis unzip dans logo.png |
 | 8 | `ACME{base64_facile_a_lire}` | note.txt | `echo QUNNRXtiYXNlNjRfZmFjaWxlX2FfbGlyZX0= base64 -d` |
-
-
-
+| 9 | `ACME{html_source_oublie}` | page web | F12 et voir le code source de la page d'acceuil|
 
 
 ## Le profil de la cible
+
+
+
+
+qui viser :  service comptabilite (Nadia Peeters)  source : contact.html 
+au nom de qui : 
 (qui viser, au nom de qui, quelle adresse, quand, quels détails, quel portail — chaque
 ligne sourcée)
 ## Le phishing kit (mission 6)
