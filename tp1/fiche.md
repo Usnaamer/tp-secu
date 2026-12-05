@@ -65,7 +65,33 @@ Faire référence à l'un des projets actuellement en cours :
 
 
 ## Le phishing kit (mission 6)
-(ce qui trahissait le faux portail ; pourquoi le MFA et le gestionnaire de mots de
-passe protègent)
+
+Le détail qui trahissait la fausse page était l’URL dans la barre d’adresse du navigateur : elle ne correspondait pas à l’adresse officielle du site, même si la page lui ressemblait parfaitement.
+
+La double authentification (MFA) réduit fortement l’intérêt de cette attaque car le mot de passe seul ne suffit plus pour accéder au compte. L'attaquant doit également obtenir un deuxième facteur d'authentification (code, notification ou clé de sécurité).
+
+Un gestionnaire de mots de passe protège presque automatiquement car il reconnaît le véritable nom de domaine du site. Il ne propose pas de remplir les identifiants sur une fausse page dont l'adresse est différente. Cela évite donc de transmettre ses identifiants à un site frauduleux.
+
+
 ## Recommandations pour ACME (3, dont une anti-phishing)
+
+### 1. Nettoyer les métadonnées avant toute publication de fichier
+
+**Constat :** l'adresse du siège était visible dans les métadonnées GPS de `siege.jpg`, l'auteur et la date de création dans `procedure-vpn.docx`, l'auteur dans `rapport-2025.pdf`, et des données sensibles étaient visibles directement dans `2024-reunion.jpg`.
+
+**Recommandation :** systématiser l'usage de `mat2` (ou un outil équivalent) sur tout document ou photo avant publication sur le site. Mettre en place une procédure interne : aucun fichier n'est mis en ligne sans être passé par cet outil au préalable.
+
+### 2. Sécuriser le portail de connexion (anti-phishing)
+
+**Constat :** le portail `login.php` / `webmail.html` transmet actuellement les identifiants en clair, sans HTTPS ni MFA, en attendant une migration VPN qui n'a pas encore eu lieu.
+
+**Recommandation :** activer HTTPS immédiatement, sans attendre la migration VPN, et mettre en place une authentification à plusieurs facteurs (MFA) sur ce portail. Même si un employé se fait piéger par une fausse page de connexion (comme démontré en mission 6 avec SET), un identifiant volé seul ne suffirait alors plus à se connecter.
+
+### 3. Imposer une double validation humaine pour tout virement
+
+**Constat :** le nom du responsable comptabilité (Nadia Peeters), le jour fixe des paiements (vendredi) et l'absence du CEO (17-20 novembre) sont déductibles des informations publiées.
+
+**Recommandation :** quel que soit l'expéditeur apparent d'une demande de virement, même « urgente et confidentielle » et semblant venir du CEO, exiger une confirmation par un canal différent (appel téléphonique à un numéro déjà connu, jamais celui indiqué dans l'e-mail) avant tout paiement. C'est la mesure la plus simple et la moins coûteuse : elle casse l'attaque même si le fraudeur a réussi toute sa reconnaissance.
+
+
 ## Une action pour moi
