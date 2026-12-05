@@ -19,13 +19,14 @@
 ## Flags
 | # | Flag | Où | Comment |
 |---|---|---|---|
-| 1 | Adresse du siège : Centre-ville / campus de l'UCLouvain à Louvain-la-Neuve (code postal 1348) fait par Sophie Maes a 8h47 en 2025 | Dans l'image du siege.jpg | exiftool |
+| 1 | Adresse du siège : `ACME{exif_garde_tout}` Centre-ville / campus de l'UCLouvain à Louvain-la-Neuve (code postal 1348) fait par Sophie Maes a 8h47 en 2025 | Dans l'image du siege.jpg | exiftool |
 | 2 | Procédure VPN ACME créée et modifiée par m.vandenberghe le 14/03/2025 à 09h12 UTC | Dans les métadonnées de `procedure-vpn.docx` | `exiftool procedure-vpn.docx` |
 | 3 | On peut voir des donnée sensibles ainsi que l'architecture du network et d'autres données ssur la photo de la réunion  | 2024-reunion.jpg  | yeux |
 | 4 | Fichier fourni ou créé/modifié par Claude, sans date de création indiquée | Dans les métadonnées C2PA et les données après le PNG de `logo.png` | `exiftool logo.png` |
 | 5 | Réseau Wi-Fi ACME-Guest, mot de passe : `ACME{qr_code_scanne}`. Auteur et date inconnus | Dans le QR code de `qr.png` | `zbarimg qr.png` |
 | 6 | Flag : `ACME{pdf_metadata_auteur}`. Auteur : j.lefevre. Date de création non renseignée | Dans les métadonnées du PDF `rapport-2025.pdf`, champ Keywords | `exiftool rapport-2025.pdf` |
-| 7 | `ACME{binwalk_zip_planque}` | secret.txt | binwalk puis unzip dans note.txt | 
+| 7 | `ACME{binwalk_zip_planque}` | secret.txt | binwalk puis unzip dans logo.png |
+| 8 | `ACME{base64_facile_a_lire}` | note.txt | `echo QUNNRXtiYXNlNjRfZmFjaWxlX2FfbGlyZX0= base64 -d` |
 
 
 
