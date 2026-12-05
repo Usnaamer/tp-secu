@@ -10,7 +10,7 @@
 | 6 | Paiements traites chaque vendredi. | contact.html | Chercher sur le site | oui |
 | 7 | s.maes Créatrice de l'image pour la réunion 2024 | 2024-reunion.jpg   | Exiftool | non |
 | 8 | Centre-ville / campus de l'UCLouvain à Louvain-la-Neuve (code postal 1348) | siege.jpg  | Exiftool | non |
-
+| 9 | m.vandenberghe est le seul emploie qui ne vigure pas sur le site | procedure-vpn.docx  | Exiftool | non |
 
 
 
