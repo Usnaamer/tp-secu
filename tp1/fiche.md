@@ -25,17 +25,45 @@
 | 7 | `ACME{binwalk_zip_planque}` | secret.txt | binwalk puis unzip dans logo.png |
 | 8 | `ACME{base64_facile_a_lire}` | note.txt | `echo QUNNRXtiYXNlNjRfZmFjaWxlX2FfbGlyZX0= base64 -d` |
 | 9 | `ACME{html_source_oublie}` | page web | F12 et voir le code source de la page d'acceuil|
+| 10| `ACME{robots_cache_le_backup}` | test le lien source | recherche |
 
 
 ## Le profil de la cible
 
+### 1. Qui cibler ?
+- **Service :** Comptabilité
+- **Contact :** Nadia Peeters
+- **Adresse :** factures@acme-be.example
+- **Source :** `contact.html`
+
+### 2. Au nom de qui ?
+- **Expéditeur :** Le CEO de l'entreprise.
+- **Contexte :** Le CEO est en déplacement du 17 au 20 novembre.
+- **Source :** `blog.html`
+
+### 3. Quelle adresse utiliser ?
+- **Adresse e-mail :** j.Lefevre@acme-be.example
+- **Source :** `equipe.html`
+
+### 4. Quand envoyer le message ?
+- **Jour :** Vendredi.
+- **Justification :** Le service comptabilité effectue les paiements ce jour-là.
+- **Source :** `contact.html`
+
+### 5. Quels détails mentionner ?
+Faire référence à l'un des projets actuellement en cours :
+- La migration du VPN.
+- Le site e-commerce actuellement en cours de fabrication.
+
+**Sources :**
+- `procedure-vpn.docx`
+- `rapport-2025.pdf`
+
+### 6. Quel portail utiliser ?
+- **Portail :** Le portail de connexion.
+- **Source :** `webmail.html`
 
 
-
-qui viser :  service comptabilite (Nadia Peeters)  source : contact.html 
-au nom de qui : 
-(qui viser, au nom de qui, quelle adresse, quand, quels détails, quel portail — chaque
-ligne sourcée)
 ## Le phishing kit (mission 6)
 (ce qui trahissait le faux portail ; pourquoi le MFA et le gestionnaire de mots de
 passe protègent)
