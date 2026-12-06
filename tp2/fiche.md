@@ -1,8 +1,18 @@
 # TP2 — Fiche de renseignement Nmap - Reconnaisance (Munguia Coca, Gaspard)
-## Scan
-| # | Information | Source (page / fichier) | Méthode (outil, commande) |
+## Scan addresse des appareils trouvé
+| # | Information | Ip | Méthode (outil, commande) |
 |---|---|---|---|
-| 1 | | | | 
+| 1 |  | 172.21.0.10 | `sudo nmap -sn 172.21.0.0/24` | 
+| 2 |  | 172.21.0.11 | `sudo nmap -sn 172.21.0.0/24` | 
+| 3 |  | 172.21.0.13 | `sudo nmap -sn 172.21.0.0/24` | 
+| 4 |  | 172.21.0.14 | `sudo nmap -sn 172.21.0.0/24` | 
+| 5 |  | 172.21.0.1 | `sudo nmap -sn 172.21.0.0/24` |
+|---|---|---|---|
+| 1 |  | 172.21.0.12 | `sudo nmap -sn 172.22.0.0/24` |
+| 2 |  | 172.21.0.13 | `sudo nmap -sn 172.22.0.0/24` |
+| 3 |  | 172.21.0.14 | `sudo nmap -sn 172.22.0.0/24` |
+| 4 |  | 172.21.0.1 | `sudo nmap -sn 172.22.0.0/24` |
+
 ## Flags
 | # | Flag | Où | Comment |
 |---|---|---|---|
