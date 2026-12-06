@@ -34,6 +34,10 @@ Enfin, les deux types de scans restent détectables par les systèmes de surveil
 Ici le but va être de voir sur le serveur de partage si on a accès a des doccument et quel doccument sont partagées depuis l'hôte `172.22.0.13` Ainsi on éffectue : `smbclient -L //172.22.0.13 -U '%' -N`
 ce scan me montre la liste des doccument publics, ensuite on test si on peut lire ce qu'il y a des ces doccument sans MDP en les testant 1 à 1 Pour /public je reçois un positif on peut en effet accèder au fichiers et dossier et executer des commandes, pour /staff nous avons un accès denied ce qui pourrait dire que pour accèder a staff il faudrait un Mdp et en effet cela ce confirme quand on utilise la commande : `smbclient //172.22.0.13/staff -U 'jdoe%Summer2024!' \ -c 'ls; get staff_roster.txt -` ou ACME nous fournit un compte cela fonctionne (voir screen pour preuves). 
 
+Le problème qu'on ici du coup c'est que des information privée sont accèsible publiqument ce qui pourrait compromettre l'infra de l'entreprise:
+
+Une solution serai d'annalyser les doccument partagées sans mdp et d'identifier lequel contienne des données sensibles qui demande a être cachéeset réserver les doccument interne au utilisateurs autoriées 
+
 
 1.2
 maintenant nous allons travailler sur la machine qui hébèrge la base de données, celle-ci est joignable avec un compte adminisstrateur et la commande : `mysql -h 172.22.0.12 -u root -p'enumR0ot' --skip-ssl`
