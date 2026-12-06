@@ -8,10 +8,10 @@
 | 4 | Aucun port ouvert sur cette machine | 172.21.0.14 | `sudo nmap -sn 172.21.0.0/24` | 
 | 5 | L'interface VM | 172.21.0.1 | `sudo nmap -sn 172.21.0.0/24` |
 |---|---|---|---|
-| 1 | Port 3306/tcp Ouvert - Service mysql 8.0.43 | 172.21.0.12 | `sudo nmap -sn 172.22.0.0/24` |
-| 2 | Port139/tcp et 445/tcp Ouvert - Service netbios-ssn samba 4 | 172.21.0.13 | `sudo nmap -sn 172.22.0.0/24` |
-| 3 | Port 161/udp Ouvert - Service sNMP  | 172.21.0.14 | `sudo nmap -sn 172.22.0.0/24` |
-| 4 | L'interface VM | 172.21.0.1 | `sudo nmap -sn 172.22.0.0/24` |
+| 1 | Port 3306/tcp Ouvert - Service mysql 8.0.43 | 172.22.0.12 | `sudo nmap -sn 172.22.0.0/24` |
+| 2 | Port139/tcp et 445/tcp Ouvert - Service netbios-ssn samba 4 | 172.22.0.13 | `sudo nmap -sn 172.22.0.0/24` |
+| 3 | Port 161/udp Ouvert - Service sNMP  | 172.22.0.14 | `sudo nmap -sn 172.22.0.0/24` |
+| 4 | L'interface VM | 172.22.0.1 | `sudo nmap -sn 172.22.0.0/24` |
 
 
 Après des scan plus approfondit et des script lancer avec les commandes : `nmap -sC 172.21.0.10,11 && nmap -p6379 --script redis-info 172.21.0.13` Les scripts nous fournissent plusieurs informations. Pour la machine 172.21.0.10, nous obtenons notamment le nom du serveur Web, qui est webserver, ainsi que la présence d'une méthode HTTP considérée comme risquée : TRACE.
