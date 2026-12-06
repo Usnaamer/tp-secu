@@ -289,3 +289,9 @@ Ce lab démontre que le protocole ARP, dépourvu de tout mécanisme d'authentifi
 
 Ces résultats illustrent l'importance de protocoles chiffrés (SSH plutôt que Telnet) et de mécanismes de sécurité au niveau de la couche liaison (comme Dynamic ARP Inspection) pour se prémunir contre ce type d'attaque.
 
+
+
+### DNS cache poisoning 
+
+Pour cette partie veuiller voir les screen le dig renvvoie le résultat attendue mais impossible d'avoir le cache d'empoisoinée
+
