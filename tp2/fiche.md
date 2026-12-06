@@ -8,9 +8,9 @@
 | 4 | Aucun port ouvert sur cette machine | 172.21.0.14 | `sudo nmap -sn 172.21.0.0/24` | 
 | 5 | L'interface VM | 172.21.0.1 | `sudo nmap -sn 172.21.0.0/24` |
 |---|---|---|---|
-| 1 |  | 172.21.0.12 | `sudo nmap -sn 172.22.0.0/24` |
-| 2 |  | 172.21.0.13 | `sudo nmap -sn 172.22.0.0/24` |
-| 3 |  | 172.21.0.14 | `sudo nmap -sn 172.22.0.0/24` |
+| 1 | Port 3306/tcp Ouvert - Service mysql 8.0.43 | 172.21.0.12 | `sudo nmap -sn 172.22.0.0/24` |
+| 2 | Port139/tcp et 445/tcp Ouvert - Service netbios-ssn samba 4 | 172.21.0.13 | `sudo nmap -sn 172.22.0.0/24` |
+| 3 | Aucun port ouvert | 172.21.0.14 | `sudo nmap -sn 172.22.0.0/24` |
 | 4 | L'interface VM | 172.21.0.1 | `sudo nmap -sn 172.22.0.0/24` |
 
 ## Flags
