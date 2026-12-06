@@ -16,6 +16,10 @@
 
 Après des scan plus approfondit et des script lancer avec les commandes : `nmap -sC 172.21.0.10,11 && nmap -p6379 --script redis-info 172.21.0.13` le script nous donne des info comme le nom du serveur websur la machine 172.21.0.10, qqui est webserver et une méthode flag comme risqué : TRACE, et pour le serveur  SSH nous avons le modèle d'entciption des clefs  ECDSA et ED25519 et pour le client Redis nous avons toutes les information lié a ma machine Kali, comme la distribution et le nombre d'hôte connecter, ce qui confirme bien que 172.21.0.1 ou 172.22.0.1 est mon intervace VM.
 
+
+Nous avons effectuer 2 type de scan  `sudo nmap -sS -p22,80 172.21.0.11 && nmap -sT -p22,80 172.21.0.11` 
+Ici la principale différence c'est la moyen de connection le paramètre sS va établire une liaison SYN ACK sans se connecter au port TCP visé, alors que sT qui est un tcp connect va se connecter au port via un connect() et regarder de là si le port est ouvert ou pas sT ne demande pas les privilège root alors que sS si, et sS est en général plus rapide de sT les2 sont détectable.  
+
 ## Flags
 | # | Flag | Où | Comment |
 |---|---|---|---|
