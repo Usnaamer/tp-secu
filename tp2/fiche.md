@@ -2,10 +2,10 @@
 ## Scan addresse des appareils trouvé
 | # | Information | Ip | Méthode (outil, commande) |
 |---|---|---|---|
-| 1 |  | 172.21.0.10 | `sudo nmap -sn 172.21.0.0/24` | 
-| 2 |  | 172.21.0.11 | `sudo nmap -sn 172.21.0.0/24` | 
-| 3 |  | 172.21.0.13 | `sudo nmap -sn 172.21.0.0/24` | 
-| 4 |  | 172.21.0.14 | `sudo nmap -sn 172.21.0.0/24` | 
+| 1 | Port 80/tcp ouvert - Service HTTP : Apache httpd 2.4.69 | 172.21.0.10 | `sudo nmap -sn 172.21.0.0/24` | 
+| 2 | Port 22/tcp ouvert - Service SSH : OpenSSH 8.9p1 (Ubuntu) | 172.21.0.11 | `sudo nmap -sn 172.21.0.0/24` | 
+| 3 | Aucun port ouvert sur cette machine | 172.21.0.13 | `sudo nmap -sn 172.21.0.0/24` | 
+| 4 | Aucun port ouvert sur cette machine | 172.21.0.14 | `sudo nmap -sn 172.21.0.0/24` | 
 | 5 | L'interface VM | 172.21.0.1 | `sudo nmap -sn 172.21.0.0/24` |
 |---|---|---|---|
 | 1 |  | 172.21.0.12 | `sudo nmap -sn 172.22.0.0/24` |
