@@ -1,12 +1,14 @@
-# TP1 — Fiche de renseignement ACME-BE (nom, prénom)
-## Trouvailles
-| # | Information | Source (page / fichier) | Méthode (outil, commande) | Fuite
-volontaire ? |
-|---|---|---|---|---|
-| 1 | | | | |
+# TP2 — Fiche de renseignement Nmap - Reconnaisance (Munguia Coca, Gaspard)
+## Scan
+| # | Information | Source (page / fichier) | Méthode (outil, commande) |
+|---|---|---|---|
+| 1 | | | | 
 ## Flags
 | # | Flag | Où | Comment |
 |---|---|---|---|
+
+
+
 ## Le profil de la cible
 (qui viser, au nom de qui, quelle adresse, quand, quels détails, quel portail — chaque
 ligne sourcée)
