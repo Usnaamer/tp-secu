@@ -45,6 +45,18 @@ une fois nous pouvons la parcourir librement:  On peut voir que leur système co
 
 On constate aussi que l'entreprise garde une trace de chaque MDP et de chaque login ce qui a terme peut crée des failles de sécuritées. 
 
+
+1.3 Cisco ENUM-2901
+| Information | Resultat | 
+|---|---|
+| IP | 172.22.0.14 |
+| Nom | enum-edge-router-01 |
+| Version | Cisco IOS 15.7(3)M3 |
+| Uptime | 79 jours |
+| Contact | noc@enum.lab |
+| Emplacement | Datacenter, Rack 12 |
+| sysServices | 78 |
+
 ## Flags
 | # | Flag | Où | Comment |
 |---|---|---|---|
