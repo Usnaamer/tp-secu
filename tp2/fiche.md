@@ -132,13 +132,11 @@ Une fois connecté, la base peut être parcourue librement :
 
 ---
 
-##  Flags
+## Mission 3 — Une version, une CVE, une preuve
 
-| # | Flag | Où | Comment |
-|---|------|----|---------|
-|   |      |    |         |
+Ici le but est d'identifier une vulnérabilité ou un risque pour le serveur due a ça version compromise, dans le laboratoire un sserveur apache a été lancé, le but était de trouver la version apache et potentielment de faille lié a cette version, dans un premier temps un curl va être fait afin d'identifier la version d'apache, : curl -sS -I http://127.0.0.1:8080/
 
----
+une fois fait nous pouvons voir le résultat et la version d'apache qui est apache 2.4.49, enuite le but est de voir si il y a des failles critiques lié a cette version en uutilisant : searchsploit apache 2.4.49, en effet il y en à en utilisant : curl -sS --path-as-is \ 'http://127.0.0.1:8080/icons/.%2e/.%2e/.%2e/.%2e/etc/passwd', je peux avoir accès a des fichier qui en temps normal ne sont pas public et cela démontre une exposition public de fichier, le but de l'adminitrateur ici va êtrede trouvé une version plus sur sans faille critique et de la mettre en ligne le plus rapidement possible.
 
 
 
