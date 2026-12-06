@@ -26,6 +26,18 @@ Le paramètre -sS effectue un scan TCP SYN. Il envoie un paquet SYN et analyse l
 Le scan -sT ne nécessite pas les privilèges root, contrairement au scan -sS, qui les nécessite généralement. De plus, -sS est généralement plus rapide que -sT.
 Enfin, les deux types de scans restent détectables par les systèmes de surveillance réseau. 
 
+
+
+## Mission 2
+
+Ici le but va être de voir sur le serveur de partage si on a accès a des doccument et quel doccument sont partagées depuis l'hôte `172.22.0.13` Ainsi on éffectue : `smbclient -L //172.22.0.13 -U '%' -N`
+ce scan me montre la liste des doccument publics, ensuite on test si on peut lire ce qu'il y a des ces doccument sans MDP en les testant 1 à 1 Pour /public je reçois un positif on peut en effet accèder au fichiers et dossier et executer des commandes, pour /staff nous avons un accès denied ce qui pourrait dire que pour accèder a staff il faudrait un Mdp et en effet cela ce confirme quand on utilise la commande : `smbclient //172.22.0.13/staff -U 'jdoe%Summer2024!' \ -c 'ls; get staff_roster.txt -` ou ACME nous fournit un compte cela fonctionne (voir screen pour preuves). 
+
+
+
+
+
+
 ## Flags
 | # | Flag | Où | Comment |
 |---|---|---|---|
