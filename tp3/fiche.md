@@ -279,7 +279,7 @@ sniff(filter=f, prn=spoof_pkt, iface="eth0")
 
 ---
 
-## Conclusion générale
+## Conclusion générale de la premiere partie 
 
 Ce lab démontre que le protocole ARP, dépourvu de tout mécanisme d'authentification, est vulnérable à des attaques de type cache poisoning par plusieurs méthodes (requête, réponse, gratuitous ARP), avec une efficacité variable selon la méthode et l'état initial du cache. Une fois le cache empoisonné dans les deux sens, l'attaquant peut se positionner en homme du milieu (MITM) et :
 
