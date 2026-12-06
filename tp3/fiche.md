@@ -67,14 +67,14 @@ sendp(pkt)
 
 | Scénario | Résultat |
 |---|---|
-| 1  B déjà dans le cache de A |  Succès — la MAC de B dans le cache de A a été remplacée par celle de M |
+| 1  B déjà dans le cache de A |  Succès  la MAC de B dans le cache de A a été remplacée par celle de M |
 | 2  B absent du cache de A |  Échec  après `arp -d 10.9.0.6` puis exécution du script, `arp -n` sur A reste vide |
 
 **Explication**
 
 Le noyau Linux de A accepte de **mettre à jour** une entrée ARP existante à partir d'une réponse non sollicitée, mais refuse de **créer** une nouvelle entrée à partir de cette même réponse si l'IP n'était pas déjà connue. C'est une mesure de prudence partielle contre l'ARP poisoning.
 
-### Task 1.C — Gratuitous ARP
+### Task 1.C   Gratuitous ARP
 
 **Script (`task1c.py`)**
 
@@ -155,7 +155,7 @@ while True:
     print("Paquets d'empoisonnement envoyés (A et B)")
     time.sleep(5)
 ```
-### Step 2 — Test avec ping (IP forwarding désactivé)
+### Step 2 Test avec ping (IP forwarding désactivé)
 
 Avec `sysctl net.ipv4.ip_forward=0` sur M, un ping lancé depuis A vers B échoue partiellement (environ **78% de paquets perdus** observés).
 
@@ -173,7 +173,7 @@ Avec `sysctl net.ipv4.ip_forward=0` sur M, un ping lancé depuis A vers B échou
 - Le taux d'échec n'est pas de 100% car le cache ARP se rafraîchit naturellement entre deux cycles d'empoisonnement (toutes les 5 secondes), laissant occasionnellement passer un paquet par le bon chemin.
 - Les alertes **"Duplicate use of X detected"** apparaissent car le réseau voit coexister les vraies annonces ARP des machines légitimes et les paquets forgés de M revendiquant les mêmes IP.
 
-### Step 3  Test avec ping (IP forwarding activé)
+### Step 3 Test avec ping (IP forwarding activé)
 
 Avec le forwarding réactivé sur M, M agit comme un routeur transparent :
 
