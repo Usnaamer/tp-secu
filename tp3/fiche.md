@@ -2,9 +2,9 @@
 
 ## Environnement
 
-- **Host A** : 10.9.0.5 — Client Telnet
-- **Host B** : 10.9.0.6 — Serveur Telnet (compte `seed` / mot de passe `dees`)
-- **Host M** : 10.9.0.105 — Attaquant
+- **Host A** : 10.9.0.5 Client Telnet
+- **Host B** : 10.9.0.6  Serveur Telnet (compte `seed` / mot de passe `dees`)
+- **Host M** : 10.9.0.105  Attaquant
 
 ---
 
