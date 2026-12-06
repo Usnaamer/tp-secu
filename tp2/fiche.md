@@ -144,8 +144,5 @@ Une fois connecté, la base peut être parcourue librement :
 
 
 
+##  Une action pour moi
 
-
-## ✅ Une action pour moi
-
-> *À compléter.*
