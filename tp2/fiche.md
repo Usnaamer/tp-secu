@@ -13,6 +13,9 @@
 | 3 | Port 161/udp Ouvert - Service sNMP  | 172.21.0.14 | `sudo nmap -sn 172.22.0.0/24` |
 | 4 | L'interface VM | 172.21.0.1 | `sudo nmap -sn 172.22.0.0/24` |
 
+
+Après des scan plus approfondit et des script lancer avec les commandes : `nmap -sC 172.21.0.10,11 && nmap -p6379 --script redis-info 172.21.0.13` le script nous donne des info comme le nom du serveur websur la machine 172.21.0.10, qqui est webserver et une méthode flag comme risqué : TRACE, et pour le serveur  SSH nous avons le modèle d'entciption des clefs  ECDSA et ED25519 et pour le client Redis nous avons toutes les information lié a ma machine Kali, comme la distribution et le nombre d'hôte connecter, ce qui confirme bien que 172.21.0.1 ou 172.22.0.1 est mon intervace VM.
+
 ## Flags
 | # | Flag | Où | Comment |
 |---|---|---|---|
