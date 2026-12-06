@@ -14,11 +14,17 @@
 | 4 | L'interface VM | 172.21.0.1 | `sudo nmap -sn 172.22.0.0/24` |
 
 
-Après des scan plus approfondit et des script lancer avec les commandes : `nmap -sC 172.21.0.10,11 && nmap -p6379 --script redis-info 172.21.0.13` le script nous donne des info comme le nom du serveur websur la machine 172.21.0.10, qqui est webserver et une méthode flag comme risqué : TRACE, et pour le serveur  SSH nous avons le modèle d'entciption des clefs  ECDSA et ED25519 et pour le client Redis nous avons toutes les information lié a ma machine Kali, comme la distribution et le nombre d'hôte connecter, ce qui confirme bien que 172.21.0.1 ou 172.22.0.1 est mon intervace VM.
+Après des scan plus approfondit et des script lancer avec les commandes : `nmap -sC 172.21.0.10,11 && nmap -p6379 --script redis-info 172.21.0.13` Les scripts nous fournissent plusieurs informations. Pour la machine 172.21.0.10, nous obtenons notamment le nom du serveur Web, qui est webserver, ainsi que la présence d'une méthode HTTP considérée comme risquée : TRACE.
+Pour le serveur SSH, nous obtenons les algorithmes de chiffrement des clés utilisés, notamment ECDSA et ED25519.
+Enfin, pour le serveur Redis, nous récupérons différentes informations sur le service, comme la distribution utilisée et le nombre de clients connectés. Ces informations permettent notamment de confirmer que l'adresse IP 172.21.0.1 ou 172.22.0.1 correspond à l'interface réseau de ma machine virtuelle Kali.
 
 
 Nous avons effectuer 2 type de scan  `sudo nmap -sS -p22,80 172.21.0.11 && nmap -sT -p22,80 172.21.0.11` 
-Ici la principale différence c'est la moyen de connection le paramètre sS va établire une liaison SYN ACK sans se connecter au port TCP visé, alors que sT qui est un tcp connect va se connecter au port via un connect() et regarder de là si le port est ouvert ou pas sT ne demande pas les privilège root alors que sS si, et sS est en général plus rapide de sT les2 sont détectable.  
+La principale différence entre ces deux scans réside dans leur méthode de connexion.
+Le paramètre -sS effectue un scan TCP SYN. Il envoie un paquet SYN et analyse la réponse du serveur sans établir de connexion TCP complète. Si le port est ouvert, le serveur répond avec un paquet SYN/ACK, auquel Nmap répond généralement par un paquet RST pour interrompre la tentative de connexion.
+À l'inverse, -sT effectue un TCP Connect Scan. Il utilise la fonction système connect() pour établir une connexion TCP complète et déterminer si le port est ouvert ou non.
+Le scan -sT ne nécessite pas les privilèges root, contrairement au scan -sS, qui les nécessite généralement. De plus, -sS est généralement plus rapide que -sT.
+Enfin, les deux types de scans restent détectables par les systèmes de surveillance réseau. 
 
 ## Flags
 | # | Flag | Où | Comment |
