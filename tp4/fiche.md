@@ -124,17 +124,11 @@ En faisant varier `N`, le dernier qui fonctionne (pas d'erreur) donne le nombre 
 
 **Prochaine étape :** tester `ORDER BY 1`, `5`, `9`, `12` pour encadrer la valeur, puis construire le `UNION SELECT` final avec le bon nombre, en plaçant `email` et `password` de la table `Users` dans deux colonnes affichées comme texte (ex: `name` et `description`).
 
-### 4. Vérification avec sqlmap *(à faire)*
+après test 9 envoie un code 500 et 12 une erreur qui précie que je ne peux  pas dépasser 10 tables je sais donc que la longeur de ma base  de donnée est de 10 tables.
 
-```bash
-sqlmap -u "http://127.0.0.1:3001/rest/products/search?q=pizza" -p q --batch --dbms=sqlite
-```
+### 4. Vérification avec sqlmap
 
-Pour dumper directement la table `Users` une fois l'injection confirmée :
-
-```bash
-sqlmap -u "http://127.0.0.1:3001/rest/products/search?q=pizza" -p q --batch --dbms=sqlite --dump -T Users
-```
+la vverification avec sqlmap me confirme tout les contat que j'ai  pu  établir jusu'à maintenant j'apprend rien et je ne découvre pas de nouvelle faille depuis cette commande.
 
 **Objectif :** vérifier que sqlmap retrouve le même type d'injection (UNION-based) et le même nombre de colonnes que le raisonnement manuel. sqlmap automatise la dichotomie mais n'ajoute rien de plus que ce qui a été fait à la main.
 
@@ -159,3 +153,11 @@ Les messages d'erreur SQL affichés en clair (comme observé ici, avec le messag
 ## Conclusion partielle
 
 Le raisonnement manuel permet d'expliquer précisément chaque étape de l'injection, de la confirmation de la faille jusqu'à la construction du payload `UNION`. Reste à finaliser : la détermination exacte du nombre de colonnes, l'extraction effective d'une donnée choisie, puis la comparaison avec la sortie de sqlmap.
+
+
+
+## Misssion 3
+
+Alors ici le but était de faires des injections XSS, le but était de crée un mail avec uninjection pour que quand l'administrateur accède a ce mail le code s'execute chez lui (voir screens) mais ce que j'ai fait c'est que j'ai crée un mail normal et la requete de création je l'ai intercepter avec Burp et modifier avec reaper, ainsi je pouvais créee un mail sans réstriction de typogaphie, une fois le mail crée, l'admin quand il se connectera au pannel le code s'executera. voilà l'injection utilisée : `"email"  :                                       "<svg onload=alert('XSS')><svg onload=alert('XSS')>@tttttttest.com"` 
+
+c'est bien le serveur qui execute le code au chargement de la page et l'admin qui est victime de l'attaque, ici la faille porte sur le fait que le serveur quand il affiche les mail et traite les donnée, il faut qu'il traite ces donnée comme du text et pas comme des balises : `<td>{{ user.email }}</td>` est un fix. 
