@@ -5,7 +5,7 @@
 > Fiche de reconnaissance réseau réalisée dans le cadre du TP2 (laboratoire ACME / ENUM) : découverte des machines, énumération des services et analyse des risques associés.
 
 
-## Mission 1 — Découverte réseau
+## Mission 1  Découverte réseau
 
 ### Réseau `172.21.0.0/24`
 
